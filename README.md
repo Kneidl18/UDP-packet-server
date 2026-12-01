@@ -43,3 +43,6 @@ general send to default ip and port (localhost, 8080): `./PP --send <pathToFile>
 send with ip and port (both optional): `./PP [-p <port>] [--ip <ip_addr>] --send <pathToFile>` <br>
 - **verbose** <br>
 for verbose output, add `-v` to the call: ```./PP -v --listen```
+## Branches
+- `main`: stop-and-wait protocol in C++ and Java, with measurements and graphs.
+- [`slidingWindow`](../../tree/slidingWindow): sliding-window variant of the C++ implementation.
